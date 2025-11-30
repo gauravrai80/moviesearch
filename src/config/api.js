@@ -1,7 +1,7 @@
 // OMDB API Configuration
 // Store your API key here for easy access and modification
 export const API_CONFIG = {
-    BASE_URL: 'http://www.omdbapi.com/',
+    BASE_URL: 'https://www.omdbapi.com/',
     API_KEY: 'adfd186f',
 };
 
